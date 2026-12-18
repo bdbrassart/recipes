@@ -8,6 +8,8 @@ A durable, plain-text recipe collection. Every recipe is a Markdown file, so it 
 recipes/
 ├── README.md            ← you are here
 ├── _template.md         ← copy this to start a new recipe
+├── INDEX.md             ← every recipe, grouped by folder
+├── appetizers/          ← dips, snacks, party food
 ├── basics/              ← stocks, sauces, doughs, spice blends
 ├── breakfast/
 ├── mains/
@@ -47,17 +49,20 @@ Folders are deliberately few and broad. Use **tags** for everything cross-cuttin
 | `source` | yes | `Grandma's index card` | URL, book plus page, or person |
 | `date_added` | yes | `2026-12-18` | ISO format, YYYY-MM-DD |
 | `rating` | no | `4` | 1–5 |
+| `trello_last_edited` | no | `2022-08-03` | Last edit date on the old Trello board (imported recipes only) |
 | `image` | no | `../images/chicken-tikka-masala.jpg` | Relative path |
 
 ### Suggested tag vocabulary
 Keep tags consistent so search works. Add new tags here when you start using them.
 
-- **Course:** `breakfast`, `main`, `side`, `soup`, `salad`, `dessert`, `snack`, `drink`
-- **Protein:** `chicken`, `beef`, `pork`, `fish`, `seafood`, `egg`, `tofu`, `bean`
+- **Course:** `breakfast`, `main`, `side`, `soup`, `salad`, `appetizer`, `dessert`, `snack`, `drink`, `basics`
+- **Protein:** `chicken`, `beef`, `pork`, `turkey`, `sausage`, `fish`, `seafood`, `egg`, `tofu`, `bean`
+- **Method:** `slow-cooker`, `instant-pot`, `one-pot`, `baked`, `griddle`, `no-cook`
 - **Diet:** `vegetarian`, `vegan`, `gluten-free`, `dairy-free`
 - **Cuisine:** `american`, `italian`, `mexican`, `indian`, `chinese`, `japanese`, `thai`, `french`, `mediterranean`
 - **Occasion:** `weeknight`, `make-ahead`, `freezer`, `holiday`, `party`, `grilling`
-- **Status:** `to-try` for recipes you've saved but haven't cooked yet
+- **Status:** `to-try` for recipes you've saved but haven't cooked yet; `incomplete` for recipes missing ingredients or steps
+- **Origin:** `family` for family recipes (Ben, Jan Brassart, Grandma Jerrie)
 
 ### Ingredients
 - One ingredient per bullet. Quantity first, then unit, then ingredient, then prep:
@@ -75,6 +80,12 @@ Keep tags consistent so search works. Add new tags here when you start using the
 - Use the Notes section as a dated changelog of tweaks and results:
   `- 2026-12-18: Cut sugar to ¾ cup. Better.`
 - Record substitutions, make-ahead and storage info, and who loved it.
+
+## Finding incomplete recipes
+
+```bash
+grep -rl "incomplete" --include="*.md" .
+```
 
 ## Searching
 
@@ -97,4 +108,12 @@ GitHub's repository search works too. If you open the folder as an **Obsidian** 
 ```bash
 pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.pdf
 pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.docx
+```
+
+## Regenerating the index
+
+`INDEX.md` lists every recipe. After adding recipes, regenerate it:
+
+```bash
+python3 scripts/build_index.py
 ```
