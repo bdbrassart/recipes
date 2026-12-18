@@ -112,8 +112,10 @@ pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.docx
 
 ## Regenerating the index
 
-`INDEX.md` lists every recipe. After adding recipes, regenerate it:
+`INDEX.md` lists every recipe. A GitHub Action (`.github/workflows/build-index.yml`) rebuilds and commits it automatically on every push to `main` that touches a recipe, so you don't need to run anything. To run it by hand:
 
 ```bash
 python3 scripts/build_index.py
 ```
+
+You can also trigger it from the repo's **Actions** tab → *Rebuild recipe index* → **Run workflow**.
