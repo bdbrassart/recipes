@@ -1,12 +1,12 @@
 ---
 title: "Grandma Jerrie's Snack Mix"
 servings: 
-tags: [appetizer, snack, holiday, family]
-source: "Grandma Jerrie; imported from Trello https://trello.com/c/KPIGezzW"
+tags: [appetizer, snack, holiday, family, grandma-jerrie]
+source: "Grandma Jerrie's recipe card; imported from Trello https://trello.com/c/KPIGezzW"
 date_added: 2026-12-18
 trello_last_edited: 2022-12-09
 rating:
-image:
+image: ../images/grandma-jerries-snack-mix.jpg
 ---
 
 # Grandma Jerrie's Snack Mix
@@ -36,3 +36,11 @@ image:
 4. Bake for 1 hour, stirring every 15 minutes.
 5. Use multiple roaster pans, if necessary.
 6. Do not use electric roaster, it burns the shit out of it.
+
+## Notes
+
+- Grandma Jerrie's handwritten card lists the nuts as "1 lb. mixed nuts & peanuts" and says to melt the butter with the seasonings, mix, and pour over the dry ingredients.
+
+## Original card
+
+![Grandma Jerrie's snack mix card](../images/grandma-jerries-snack-mix.jpg)

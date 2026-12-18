@@ -1,6 +1,6 @@
 # Recipe Index
 
-58 recipes. Regenerate with `python3 scripts/build_index.py`.
+71 recipes. Regenerate with `python3 scripts/build_index.py`.
 
 ## Appetizers
 
@@ -13,10 +13,17 @@
 
 ## Baking
 
+- [Banana Chocolate Chip Bread](baking/banana-chocolate-chip-bread.md)
 - [Ben's Famous Thin and Chewy Dark Chocolate Chip Cookies](baking/bens-dark-chocolate-chip-cookies.md)
+- [Cranberry Nut Bread](baking/cranberry-nut-bread.md)
 - [Jan Brassart's Christmas Cookies](baking/jan-brassart-christmas-cookies.md)
 - [Jan Brassart's Simple Shortbread](baking/jan-brassart-simple-shortbread.md)
+- [Lemon Bread](baking/lemon-bread.md)
 - [Nanner Bread](baking/nanner-bread.md)
+- [Poppy Seed Bread](baking/poppy-seed-bread.md)
+- [Spirited Chocolate Muffins](baking/spirited-chocolate-muffins.md)
+- [Strawberry Bread](baking/strawberry-bread.md)
+- [Sugar Cookies](baking/sugar-cookies.md)
 
 ## Basics
 
@@ -26,7 +33,16 @@
 
 ## Breakfast
 
+- [Asparagus Ham Quiche](breakfast/asparagus-ham-quiche.md)
 - [Instant Pot Sous Vide Egg Bites](breakfast/instant-pot-egg-bites.md)
+- [Northrup Eggs](breakfast/northrup-eggs.md)
+- [Sausage Mushroom Breakfast Casserole](breakfast/sausage-mushroom-breakfast-casserole.md)
+- [Scrumptious Eggs](breakfast/scrumptious-eggs.md)
+
+## Desserts
+
+- [English Toffee](desserts/english-toffee.md)
+- [Gene's Raw Peanut Brittle](desserts/genes-raw-peanut-brittle.md)
 
 ## Mains
 

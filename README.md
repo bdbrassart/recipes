@@ -62,7 +62,7 @@ Keep tags consistent so search works. Add new tags here when you start using the
 - **Cuisine:** `american`, `italian`, `mexican`, `indian`, `chinese`, `japanese`, `thai`, `french`, `mediterranean`
 - **Occasion:** `weeknight`, `make-ahead`, `freezer`, `holiday`, `party`, `grilling`
 - **Status:** `to-try` for recipes you've saved but haven't cooked yet; `incomplete` for recipes missing ingredients or steps
-- **Origin:** `family` for family recipes (Ben, Jan Brassart, Grandma Jerrie)
+- **Origin:** `family` for family recipes (Ben, Jan Brassart, Grandma Jerrie); `grandma-jerrie` for recipes from her card box
 
 ### Ingredients
 - One ingredient per bullet. Quantity first, then unit, then ingredient, then prep:
