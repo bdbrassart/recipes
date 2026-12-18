@@ -37,7 +37,7 @@
 - [Copycat Big Mac Sliders](mains/copycat-big-mac-sliders.md)
 - [Creamy Garlic Chicken](mains/creamy-garlic-chicken.md)
 - [Crunchy Southwest Chicken Wraps](mains/crunchy-southwest-chicken-wraps.md)
-- [Dirty Rice](mains/dirty-rice.md) *(incomplete)*
+- [Earl Wayne Callahan's Dirty Rice](mains/earl-wayne-callahans-dirty-rice.md)
 - [Ginger Zucchini Turkey Burgers](mains/ginger-zucchini-turkey-burgers.md)
 - [Grilled Cheeseburger Wraps](mains/grilled-cheeseburger-wraps.md)
 - [Ground Beef Enchiladas](mains/ground-beef-enchiladas.md)
