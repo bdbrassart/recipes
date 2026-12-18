@@ -1,0 +1,100 @@
+# Recipes
+
+A durable, plain-text recipe collection. Every recipe is a Markdown file, so it can be read in any text editor, rendered on GitHub, opened in Obsidian, or turned into PDF/HTML with Pandoc, today or decades from now.
+
+## Layout
+
+```
+recipes/
+├── README.md            ← you are here
+├── _template.md         ← copy this to start a new recipe
+├── basics/              ← stocks, sauces, doughs, spice blends
+├── breakfast/
+├── mains/
+├── sides/
+├── soups/
+├── baking/              ← breads, cakes, cookies, pies
+├── desserts/
+├── drinks/
+└── images/              ← photos, named to match the recipe file
+```
+
+Folders are deliberately few and broad. Use **tags** for everything cross-cutting (cuisine, protein, diet, season, occasion).
+
+## Adding a recipe
+
+1. Copy `_template.md` into the right folder.
+2. Rename it using lowercase words joined by hyphens: `mains/chicken-tikka-masala.md`.
+3. Fill in the front matter and sections. Delete any optional fields you don't need.
+4. Commit: `git add . && git commit -m "Add chicken tikka masala"`.
+
+## Conventions
+
+### File names
+- Lowercase, hyphen-separated, no dates or special characters: `brown-butter-chocolate-chip-cookies.md`
+- Images share the recipe's name: `images/brown-butter-chocolate-chip-cookies.jpg`
+
+### Front matter (YAML)
+
+| Field | Required | Example | Notes |
+|---|---|---|---|
+| `title` | yes | `Chicken Tikka Masala` | Display name |
+| `servings` | yes | `4` | Number, or text like `"2 loaves"` |
+| `prep_time` | no | `20 min` | Hands-on time |
+| `cook_time` | no | `35 min` | Oven or stove time |
+| `total_time` | no | `1 hr 30 min` | Include marinating, rising, chilling |
+| `tags` | yes | `[indian, chicken, weeknight]` | Lowercase, singular where possible |
+| `source` | yes | `Grandma's index card` | URL, book plus page, or person |
+| `date_added` | yes | `2026-12-18` | ISO format, YYYY-MM-DD |
+| `rating` | no | `4` | 1–5 |
+| `image` | no | `../images/chicken-tikka-masala.jpg` | Relative path |
+
+### Suggested tag vocabulary
+Keep tags consistent so search works. Add new tags here when you start using them.
+
+- **Course:** `breakfast`, `main`, `side`, `soup`, `salad`, `dessert`, `snack`, `drink`
+- **Protein:** `chicken`, `beef`, `pork`, `fish`, `seafood`, `egg`, `tofu`, `bean`
+- **Diet:** `vegetarian`, `vegan`, `gluten-free`, `dairy-free`
+- **Cuisine:** `american`, `italian`, `mexican`, `indian`, `chinese`, `japanese`, `thai`, `french`, `mediterranean`
+- **Occasion:** `weeknight`, `make-ahead`, `freezer`, `holiday`, `party`, `grilling`
+- **Status:** `to-try` for recipes you've saved but haven't cooked yet
+
+### Ingredients
+- One ingredient per bullet. Quantity first, then unit, then ingredient, then prep:
+  `- 2 cups all-purpose flour, sifted`
+- Use the units the original recipe used. Add weights in parentheses when you know them:
+  `- 1 cup (120 g) all-purpose flour`
+- Group with `###` subheadings when a recipe has components (Marinade, Sauce, Topping).
+- Mark optional items: `- ¼ tsp cayenne (optional)`
+
+### Instructions
+- Numbered steps, one action or stage per step.
+- Put temperatures and times in the step where they apply: "Bake at 375°F for 12–14 minutes."
+
+### Notes
+- Use the Notes section as a dated changelog of tweaks and results:
+  `- 2026-12-18: Cut sugar to ¾ cup. Better.`
+- Record substitutions, make-ahead and storage info, and who loved it.
+
+## Searching
+
+From the repo folder:
+
+```bash
+# All recipes tagged vegetarian
+grep -rl "vegetarian" --include="*.md" .
+
+# Everything that uses buttermilk
+grep -ril "buttermilk" --include="*.md" .
+```
+
+GitHub's repository search works too. If you open the folder as an **Obsidian** vault, the Dataview plugin can query the front matter (for example, every `weeknight` recipe rated 4 or higher).
+
+## Exporting
+
+[Pandoc](https://pandoc.org) converts any recipe for printing or sharing:
+
+```bash
+pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.pdf
+pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.docx
+```
