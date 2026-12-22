@@ -1,7 +1,7 @@
 ---
 title: "Jan Brassart's Simple Shortbread"
 servings: 
-tags: [dessert, family]
+tags: [dessert, family, jan-brassart]
 source: "Jan Brassart; imported from Trello https://trello.com/c/q9X4CRHq"
 date_added: 2026-12-18
 trello_last_edited: 2026-05-25
