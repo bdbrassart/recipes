@@ -1,6 +1,6 @@
 # Recipe Index
 
-72 recipes. Regenerate with `python3 scripts/build_index.py`.
+73 recipes. Regenerate with `python3 scripts/build_index.py`.
 
 ## Appetizers
 
@@ -66,6 +66,7 @@
 - [Instant Pot Mississippi Pot Roast](mains/instant-pot-mississippi-pot-roast.md)
 - [Just-Like-Taco-Bell Chicken Quesadilla](mains/taco-bell-chicken-quesadilla.md)
 - [Maple Mustard Chicken](mains/maple-mustard-chicken.md)
+- [Meatballs](mains/meatballs.md)
 - [Mexican Picadillo](mains/mexican-picadillo.md)
 - [Mexican Pizza](mains/mexican-pizza.md)
 - [Mongolian Ground Beef](mains/mongolian-ground-beef.md)

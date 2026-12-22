@@ -1,7 +1,7 @@
 ---
 title: Creamy Pumpkin Dip
 servings: "4 cups"
-tags: [appetizer, dip, dessert, holiday, make-ahead, no-cook]
+tags: [appetizer, dip, dessert, holiday, make-ahead, no-cook, family, grandma-jerrie]
 source: "Printed recipe sheet that came with Nyakers gingersnaps"
 date_added: 2026-12-22
 rating:
