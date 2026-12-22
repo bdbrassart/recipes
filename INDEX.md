@@ -1,10 +1,11 @@
 # Recipe Index
 
-71 recipes. Regenerate with `python3 scripts/build_index.py`.
+72 recipes. Regenerate with `python3 scripts/build_index.py`.
 
 ## Appetizers
 
 - [3-Ingredient Cream Cheese Sausage Dip](appetizers/cream-cheese-sausage-dip.md)
+- [Creamy Pumpkin Dip](appetizers/creamy-pumpkin-dip.md)
 - [Croissant Sausage Bites](appetizers/crescent-sausage-bites.md)
 - [Grandma Jerrie's Snack Mix](appetizers/grandma-jerries-snack-mix.md)
 - [Reuben Dip](appetizers/reuben-dip.md)
