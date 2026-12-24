@@ -1,6 +1,6 @@
 # Recipe Index
 
-115 recipes. Regenerate with `python3 scripts/build_index.py`.
+116 recipes. Regenerate with `python3 scripts/build_index.py`.
 
 ## Appetizers
 
@@ -47,6 +47,7 @@
 - [Bread and Butter Pickles](basics/bread-and-butter-pickles.md)
 - [Buttermilk Substitute](basics/buttermilk-substitute.md)
 - [Evelyn's Catsup](basics/evelyns-catsup.md)
+- [Sugar Cookie Icing](basics/sugar-cookie-icing.md)
 - [Tari Parmely's Sugar Cookie Icing](basics/tari-parmely-sugar-cookie-icing.md)
 
 ## Breakfast
