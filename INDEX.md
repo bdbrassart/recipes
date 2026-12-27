@@ -1,6 +1,19 @@
 # Recipe Index
 
-116 recipes. Regenerate with `python3 scripts/build_index.py`.
+116 recipes. Back to [Home](Home.md).
+
+## Breakfast
+
+- [Asparagus Ham Quiche](breakfast/asparagus-ham-quiche.md)
+- [Breakfast Pizza](breakfast/breakfast-pizza.md)
+- [Egg and Sausage Strata](breakfast/egg-sausage-strata.md)
+- [English Muffin Breakfast Strata](breakfast/english-muffin-breakfast-strata.md)
+- [Fiesta Quiche](breakfast/fiesta-quiche.md)
+- [Float Trip Pancakes and Pie-Iron Fruit Pies](breakfast/float-trip-pancakes-fruit-pies.md)
+- [Instant Pot Sous Vide Egg Bites](breakfast/instant-pot-egg-bites.md)
+- [Northrup Eggs](breakfast/northrup-eggs.md)
+- [Sausage Mushroom Breakfast Casserole](breakfast/sausage-mushroom-breakfast-casserole.md)
+- [Scrumptious Eggs](breakfast/scrumptious-eggs.md)
 
 ## Appetizers
 
@@ -16,67 +29,17 @@
 - [Sweet and Sour Meatballs](appetizers/sweet-and-sour-meatballs.md)
 - [Veggie Pizza](appetizers/veggie-pizza.md)
 
-## Baking
+## Soups
 
-- [Banana Bars](baking/banana-bars.md)
-- [Banana Chocolate Chip Bread](baking/banana-chocolate-chip-bread.md)
-- [Ben's Famous Thin and Chewy Dark Chocolate Chip Cookies](baking/bens-dark-chocolate-chip-cookies.md)
-- [Cashew Cookies](baking/cashew-cookies.md)
-- [Chocolate Crinkles II](baking/chocolate-crinkles-ii.md)
-- [Cranberry Nut Bread](baking/cranberry-nut-bread.md)
-- [Italian Cream Cake](baking/italian-cream-cake.md)
-- [Jan Brassart's Christmas Cookies](baking/jan-brassart-christmas-cookies.md)
-- [Jan Brassart's Simple Shortbread](baking/jan-brassart-simple-shortbread.md)
-- [Joan Westberg's Carrot Cake](baking/joan-westberg-carrot-cake.md)
-- [Lemon Bread](baking/lemon-bread.md)
-- [Nanner Bread](baking/nanner-bread.md)
-- [Pecan Thumbprint Cookies](baking/pecan-thumbprint-cookies.md)
-- [Poppy Seed Bread](baking/poppy-seed-bread.md)
-- [Rhubarb Crunch Cake](baking/rhubarb-crunch-cake.md)
-- [Rhubarb Dream Bars](baking/rhubarb-dream-bars.md)
-- [Ruth Wise's Pumpkin Muffins](baking/ruth-wise-pumpkin-muffins.md)
-- [Spirited Chocolate Muffins](baking/spirited-chocolate-muffins.md)
-- [Strawberry Bread](baking/strawberry-bread.md)
-- [Sugar Cookies](baking/sugar-cookies.md)
-- [Zucchini Chocolate Cake](baking/zucchini-chocolate-cake.md)
+- [Crack Chicken Noodle Soup](soups/crack-chicken-noodle-soup.md)
+- [Creamy Sausage Tortellini Soup](soups/creamy-sausage-tortellini-soup.md)
+- [Crockpot Hash Brown Soup](soups/crockpot-hash-brown-soup.md)
+- [Leek-Potato Soup](soups/leek-potato-soup.md)
+- [Potato Soup (Vegetable Broth)](soups/potato-soup-vegetable.md)
+- [Potato Soup with Bacon and Cream Cheese](soups/potato-soup-bacon-cream-cheese.md)
+- [Sausage-Potato Soup](soups/sausage-potato-soup.md)
 
-## Basics
-
-- [3-Pepper Fajita Rub](basics/3-pepper-fajita-rub.md)
-- [Alton Brown's Taco Potion #19](basics/alton-brown-taco-potion-19.md)
-- [Bread and Butter Pickles](basics/bread-and-butter-pickles.md)
-- [Buttermilk Substitute](basics/buttermilk-substitute.md)
-- [Evelyn's Catsup](basics/evelyns-catsup.md)
-- [Sugar Cookie Icing](basics/sugar-cookie-icing.md)
-- [Tari Parmely's Sugar Cookie Icing](basics/tari-parmely-sugar-cookie-icing.md)
-
-## Breakfast
-
-- [Asparagus Ham Quiche](breakfast/asparagus-ham-quiche.md)
-- [Breakfast Pizza](breakfast/breakfast-pizza.md)
-- [Egg and Sausage Strata](breakfast/egg-sausage-strata.md)
-- [English Muffin Breakfast Strata](breakfast/english-muffin-breakfast-strata.md)
-- [Fiesta Quiche](breakfast/fiesta-quiche.md)
-- [Float Trip Pancakes and Pie-Iron Fruit Pies](breakfast/float-trip-pancakes-fruit-pies.md)
-- [Instant Pot Sous Vide Egg Bites](breakfast/instant-pot-egg-bites.md)
-- [Northrup Eggs](breakfast/northrup-eggs.md)
-- [Sausage Mushroom Breakfast Casserole](breakfast/sausage-mushroom-breakfast-casserole.md)
-- [Scrumptious Eggs](breakfast/scrumptious-eggs.md)
-
-## Desserts
-
-- [Classic Flan](desserts/classic-flan.md)
-- [Crockpot Candy](desserts/crockpot-candy.md)
-- [English Toffee](desserts/english-toffee.md)
-- [Gene's Raw Peanut Brittle](desserts/genes-raw-peanut-brittle.md)
-- [Peanut Butter Haystacks](desserts/peanut-butter-haystacks.md)
-- [Pecan Pie](desserts/pecan-pie.md)
-
-## Drinks
-
-- [Christmas Mimosas](drinks/christmas-mimosas.md)
-
-## Mains
+## Main Dishes
 
 - [Authentic Pork Carnitas](mains/pork-carnitas.md)
 - [BBQ Brisket](mains/bbq-brisket.md)
@@ -135,12 +98,49 @@
 - [Instant Pot Butter Herb Rice](sides/instant-pot-butter-herb-rice.md)
 - [Italian Pasta Salad](sides/italian-pasta-salad.md)
 
-## Soups
+## Breads & Baking
 
-- [Crack Chicken Noodle Soup](soups/crack-chicken-noodle-soup.md)
-- [Creamy Sausage Tortellini Soup](soups/creamy-sausage-tortellini-soup.md)
-- [Crockpot Hash Brown Soup](soups/crockpot-hash-brown-soup.md)
-- [Leek-Potato Soup](soups/leek-potato-soup.md)
-- [Potato Soup (Vegetable Broth)](soups/potato-soup-vegetable.md)
-- [Potato Soup with Bacon and Cream Cheese](soups/potato-soup-bacon-cream-cheese.md)
-- [Sausage-Potato Soup](soups/sausage-potato-soup.md)
+- [Banana Bars](baking/banana-bars.md)
+- [Banana Chocolate Chip Bread](baking/banana-chocolate-chip-bread.md)
+- [Ben's Famous Thin and Chewy Dark Chocolate Chip Cookies](baking/bens-dark-chocolate-chip-cookies.md)
+- [Cashew Cookies](baking/cashew-cookies.md)
+- [Chocolate Crinkles II](baking/chocolate-crinkles-ii.md)
+- [Cranberry Nut Bread](baking/cranberry-nut-bread.md)
+- [Italian Cream Cake](baking/italian-cream-cake.md)
+- [Jan Brassart's Christmas Cookies](baking/jan-brassart-christmas-cookies.md)
+- [Jan Brassart's Simple Shortbread](baking/jan-brassart-simple-shortbread.md)
+- [Joan Westberg's Carrot Cake](baking/joan-westberg-carrot-cake.md)
+- [Lemon Bread](baking/lemon-bread.md)
+- [Nanner Bread](baking/nanner-bread.md)
+- [Pecan Thumbprint Cookies](baking/pecan-thumbprint-cookies.md)
+- [Poppy Seed Bread](baking/poppy-seed-bread.md)
+- [Rhubarb Crunch Cake](baking/rhubarb-crunch-cake.md)
+- [Rhubarb Dream Bars](baking/rhubarb-dream-bars.md)
+- [Ruth Wise's Pumpkin Muffins](baking/ruth-wise-pumpkin-muffins.md)
+- [Spirited Chocolate Muffins](baking/spirited-chocolate-muffins.md)
+- [Strawberry Bread](baking/strawberry-bread.md)
+- [Sugar Cookies](baking/sugar-cookies.md)
+- [Zucchini Chocolate Cake](baking/zucchini-chocolate-cake.md)
+
+## Desserts & Candy
+
+- [Classic Flan](desserts/classic-flan.md)
+- [Crockpot Candy](desserts/crockpot-candy.md)
+- [English Toffee](desserts/english-toffee.md)
+- [Gene's Raw Peanut Brittle](desserts/genes-raw-peanut-brittle.md)
+- [Peanut Butter Haystacks](desserts/peanut-butter-haystacks.md)
+- [Pecan Pie](desserts/pecan-pie.md)
+
+## Drinks
+
+- [Christmas Mimosas](drinks/christmas-mimosas.md)
+
+## Basics, Seasonings & Canning
+
+- [3-Pepper Fajita Rub](basics/3-pepper-fajita-rub.md)
+- [Alton Brown's Taco Potion #19](basics/alton-brown-taco-potion-19.md)
+- [Bread and Butter Pickles](basics/bread-and-butter-pickles.md)
+- [Buttermilk Substitute](basics/buttermilk-substitute.md)
+- [Evelyn's Catsup](basics/evelyns-catsup.md)
+- [Sugar Cookie Icing](basics/sugar-cookie-icing.md)
+- [Tari Parmely's Sugar Cookie Icing](basics/tari-parmely-sugar-cookie-icing.md)

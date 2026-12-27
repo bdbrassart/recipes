@@ -7,7 +7,8 @@ A durable, plain-text recipe collection. Every recipe is a Markdown file, so it 
 ```
 recipes/
 ├── README.md            ← you are here
-├── _template.md         ← copy this to start a new recipe
+├── Home.md              ← start here (landing page in Obsidian)
+├── _templates/recipe.md ← template for a new recipe
 ├── INDEX.md             ← every recipe, grouped by folder
 ├── appetizers/          ← dips, snacks, party food
 ├── basics/              ← stocks, sauces, doughs, spice blends
@@ -25,7 +26,7 @@ Folders are deliberately few and broad. Use **tags** for everything cross-cuttin
 
 ## Adding a recipe
 
-1. Copy `_template.md` into the right folder.
+1. Copy `_templates/recipe.md` into the right folder. In Obsidian, create a new note in the folder and use **Insert template** (enable the core Templates plugin once; it's already pointed at `_templates`).
 2. Rename it using lowercase words joined by hyphens: `mains/chicken-tikka-masala.md`.
 3. Fill in the front matter and sections. Delete any optional fields you don't need.
 4. Commit: `git add . && git commit -m "Add chicken tikka masala"`.
@@ -110,9 +111,17 @@ pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.pdf
 pandoc mains/chicken-tikka-masala.md -o chicken-tikka-masala.docx
 ```
 
+## Using it in Obsidian
+
+The repo is an Obsidian vault. Open the folder with "Open folder as vault" and start from `Home.md`.
+
+- `.obsidian/app.json` is committed: new attachments go to `images/`, links stay as standard Markdown links (so they also work on GitHub), and `scripts/` and `_templates/` are left out of search.
+- Per-device files (window layout, caches, plugin data that can hold tokens) are in `.gitignore`.
+- Tags in each recipe's front matter show up in Obsidian's tag pane. The #tags on `Home.md` are clickable.
+
 ## Regenerating the index
 
-`INDEX.md` lists every recipe. A GitHub Action (`.github/workflows/build-index.yml`) rebuilds and commits it automatically on every push to `main` that touches a recipe, so you don't need to run anything. To run it by hand:
+`INDEX.md` lists every recipe and `Home.md` is the landing page; both are generated. A GitHub Action (`.github/workflows/build-index.yml`) rebuilds and commits it automatically on every push to `main` that touches a recipe, so you don't need to run anything. To run it by hand:
 
 ```bash
 python3 scripts/build_index.py

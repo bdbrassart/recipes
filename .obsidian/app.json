@@ -1,0 +1,11 @@
+{
+  "attachmentFolderPath": "images",
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": true,
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "scripts/",
+    "_templates/"
+  ],
+  "showFrontmatter": true
+}

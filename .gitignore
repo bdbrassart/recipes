@@ -1,0 +1,15 @@
+# Obsidian: per-device state (window layout, open tabs, caches)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/graph.json
+.trash/
+
+# Plugin data files can hold access tokens (e.g. GitHub sync plugins); keep them on each device
+.obsidian/plugins/*/data.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
