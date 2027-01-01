@@ -1,14 +1,14 @@
 ---
-title: Meatballs
+title: "Grandma Jerrie's Meatballs"
 servings: 
 tags: [main, beef, baked, make-ahead, party, family, grandma-jerrie]
 source: "Grandma Jerrie's recipe notebook"
 date_added: 2026-12-22
 rating:
-image: ../images/meatballs.jpg
+image: ../images/grandma-jerries-meatballs.jpg
 ---
 
-# Meatballs
+# Grandma Jerrie's Meatballs
 
 Baked meatballs in a smoky, sweet ketchup sauce.
 
@@ -49,4 +49,4 @@ Baked meatballs in a smoky, sweet ketchup sauce.
 
 ## Original recipe
 
-![Grandma Jerrie's meatballs page](../images/meatballs.jpg)
+![Grandma Jerrie's meatballs page](../images/grandma-jerries-meatballs.jpg)
